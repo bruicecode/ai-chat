@@ -1,0 +1,119 @@
+.send-btn {
+  z-index: 1;
+  margin-left: 10px;
+  margin-right: 10px;
+  width: 35px;
+  height: 35px;
+  background: #eeeeee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s;
+  box-shadow: inset 10px 10px 10px rgba(190, 1, 254, 0.05),
+    5px 10px 5px rgba(190, 1, 254, 0.1),
+    10px 15px 15px rgba(190, 1, 254, 0.1),
+    inset -10px -10px 15px rgba(255, 255, 255, 0.5);
+  border-radius: 44% 56% 65% 35% / 57% 58% 42% 43%;
+  animation: move2 8s linear infinite forwards;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+@keyframes move2 {
+  30% {
+    border-radius: 36% 64% 30% 60% / 48% 70% 30% 52%;
+  }
+
+  60% {
+    border-radius: 61% 39% 30% 60% / 48% 70% 30% 52%;
+  }
+}
+
+.row-vertical-center {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.bottom-bg {
+  position: fixed;
+  height: 55px;
+  padding-bottom: env(safe-area-inset-bottom);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: white;
+}
+
+.bottom-input-bg {
+  display:flex;
+  flex: 1;
+  height: 32px;
+  padding: 0 5px;
+  align-items: center;
+  border-radius: 20px;
+  border: 1px solid #dbdada;
+}
+
+.bottom-input-bg input {
+  width: 100%;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.picture-bg {
+  position: absolute;
+  right: 15px;
+  display: grid;
+  left: 0;
+  justify-content: flex-end;
+  flex-direction: column;
+}
+
+.image-size {
+  width: 36px;
+  height: 36px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.speech-text {
+  color: #666666;
+  text-align: center;
+  width: 100%;
+}
+
+.speech-hint {
+  width: 100%;
+  height: 70px;
+  position: absolute;
+  background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.9), white);
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999999;
+}
+
+button::after {
+  border: none;
+}
+
+.wave-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.wave-bar {
+  border-radius: 3px;
+  width: 3px;
+  background-color: white;
+  margin-left: 3px;
+  transition: height 0.1s ease-in-out;
+}
+
+.bottom-height {
+  height: env(safe-area-inset-bottom);
+}

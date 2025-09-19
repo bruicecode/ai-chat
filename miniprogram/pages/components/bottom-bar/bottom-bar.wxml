@@ -1,0 +1,23 @@
+<view class="bottom-bg" style="bottom: {{inputBottom}}px;">
+  <view class="row-vertical-center">
+    <image bind:tap="onChangeType" src="/assets/{{isSpeech?'keyboard':'speech'}}.png" class="image-size" mode="widthFix"></image>
+    <view wx:if="{{!isSpeech}}" class="bottom-input-bg">
+      <input bindinput="onInput" value="{{value}}" bindkeyboardheightchange="onFocus" bindblur="onBlur" adjust-position="{{false}}" placeholder="请在此输入您要提问的内容"></input>
+    </view>
+    <view wx:else class="bottom-input-bg" style="background-color: {{color}};" bind:touchstart="onTouchStart" bind:touchend="onTouchEnd" bind:touchmove="onTouchMove">
+      <text wx:if="{{recStatus!=1}}" class="speech-text">按住说话</text>
+      <view wx:else class="wave-container">
+        <block wx:for="{{waveBars}}" wx:key="index">
+          <view class="wave-bar" style="height: {{item.height}}px;"></view>
+        </block>
+      </view>
+    </view>
+    <view class="send-btn" style="background:{{value==''?'#e4e4e4':'#c61dff'}};">
+      <image src="/assets/{{value==''?'send_dis':'send'}}.png"  class="image-size" mode="widthFix" bind:tap="onClickSend"></image>
+    
+    </view>
+  </view>
+</view>
+<view wx:if="{{recStatus==1}}" class="speech-hint" style="bottom: {{inputBottom+safeBottom+55}}px;">
+  <text>{{isOverrun?'松开取消':'松开发送，上移取消'}}</text>
+</view>

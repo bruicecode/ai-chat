@@ -1,0 +1,6 @@
+
+<view class="top-bg" style="padding-top: {{statusBarHeight}}px;height:{{titleBarHeight}}px;">
+  <view class="top-title">
+    <text>聊天机器人</text>
+  </view>
+</view>

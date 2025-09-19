@@ -1,0 +1,31 @@
+.top-bg {
+  width: 100%;
+  background: linear-gradient(-45deg, #42c4f0, #e9a5c6, #a360e2, #b98fe0);
+  background-size: 600% 300%;
+  animation: gradientBG 5s ease infinite;
+  border-bottom-right-radius: 35px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.top-title{
+  display: flex;
+  margin-top: 8px;
+  justify-content: center;
+  color: white;
+  height: 100%;
+  width: 100%;
+  font-size: 20px;
+}

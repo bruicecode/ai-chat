@@ -1,0 +1,21 @@
+<view>
+   <top-bar></top-bar>
+   <scroll-view scroll-y scroll-into-view="{{scrollIntoView}}" style="height:{{scrollHeight}}px;">
+      <view wx:for="{{messages}}" wx:key="index" class="column">
+        <view wx:if="{{item.role=='user'}}" class="input-border column" style="align-items: flex-end;">
+          <image wx:if="{{item.imgUrl}}" src="{{item.imgUrl}}" class="input-picture" mode="widthFix"></image>
+          <text class="text-mdeium-main">{{item.content}}</text> 
+        </view>
+        <view class="data-border" wx:else>
+          <view wx:if="{{sendState==1&&index==messages.length-1}}" style="margin:10px;">
+            <van-loading size="20px" color="#0066ff">
+            <view style="color: #0066ff;">加载中...</view>
+          </van-loading>
+          </view>
+          <towxml nodes="{{item.content||answer}}"></towxml>
+        </view>
+        <view id="data-{{index}}"></view>
+      </view>
+    </scroll-view>
+   <bottom-bar sendState="{{sendState}}" bindonClickSend="onClickSend"></bottom-bar>
+</view>

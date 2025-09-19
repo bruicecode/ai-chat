@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "top-bar":"../components/top-bar/top-bar",
+    "bottom-bar":"../components/bottom-bar/bottom-bar",
+    "van-loading": "@vant/weapp/dist/loading/index",
+    "towxml": "../../towxml/towxml"
+  },
+  "navigationStyle": "custom",
+  "disableScroll": true
+}
