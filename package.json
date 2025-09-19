@@ -1,0 +1,12 @@
+{
+  "name": "miniprogram-ts-quickstart",
+  "version": "1.0.0",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "miniprogram-api-typings": "^4.0.2"
+  }
+}
